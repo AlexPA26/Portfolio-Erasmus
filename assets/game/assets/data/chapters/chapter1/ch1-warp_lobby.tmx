@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="28" height="18" tilewidth="50" tileheight="50" infinite="0" nextlayerid="38" nextobjectid="2298">
+ <properties>
+  <property name="songName" value="rain"/>
+ </properties>
+ <tileset firstgid="1" source="ch1-tiles.tsx"/>
+ <tileset firstgid="89" source="../../textures/trampoline.tsx"/>
+ <tileset firstgid="92" source="../../textures/save.tsx"/>
+ <tileset firstgid="93" source="../../textures/spike.tsx"/>
+ <tileset firstgid="101" source="../../textures/laser.tsx"/>
+ <tileset firstgid="119" source="../../textures/light.tsx"/>
+ <tileset firstgid="121" source="../../textures/trampoline-mini.tsx"/>
+ <tileset firstgid="130" source="../../textures/transition-tiles.tsx"/>
+ <tileset firstgid="135" source="../../textures/small-spike.tsx"/>
+ <tileset firstgid="139" source="../../textures/coins.tsx"/>
+ <layer id="1" name="tiles-main" width="28" height="18">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,75,76,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,75,76,75,0,0,
+0,0,74,0,74,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,74,0,74,0,0,
+0,0,75,76,75,0,0,0,75,0,0,0,0,0,0,0,0,0,0,75,0,0,0,75,76,75,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+76,76,76,75,76,76,76,76,76,76,76,75,0,0,0,0,0,75,76,76,76,76,76,76,75,76,76,76,
+0,0,0,0,0,0,0,0,0,0,0,74,0,0,0,0,0,74,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,74,0,0,0,0,0,74,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,74,0,0,0,0,0,74,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,74,0,0,0,0,0,74,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="5" name="tiles-deco" width="28" height="18">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,73,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,73,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,0,0,0,
+0,0,0,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,0,0,0,
+0,0,0,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,0,0,0,
+0,0,0,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,0,0,0,
+0,0,0,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+73,73,73,73,73,73,73,73,73,73,73,0,0,0,0,0,0,0,73,73,73,73,73,73,73,73,73,73,
+73,73,73,73,73,73,73,73,73,73,73,0,0,0,0,0,0,0,73,73,73,73,73,73,73,73,73,73,
+73,73,73,73,73,73,73,73,73,73,73,0,0,0,0,0,0,0,73,73,73,73,73,73,73,73,73,73,
+73,73,73,73,73,73,73,73,73,73,73,0,0,0,0,0,0,0,73,73,73,73,73,73,73,73,73,73
+</data>
+ </layer>
+ <layer id="18" name="tiles-deco2" width="28" height="18">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,
+0,0,0,31,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,31,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,31,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,31,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,31,0,0,0,0,0,0,0,0,0,31,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="16" name="falling">
+  <properties>
+   <property name="direction" value="down"/>
+  </properties>
+ </objectgroup>
+ <objectgroup id="13" name="platform"/>
+ <objectgroup id="33" name="image"/>
+ <objectgroup id="7" name="trampoline"/>
+ <objectgroup id="26" name="camera"/>
+ <objectgroup id="28" name="solid_block"/>
+ <objectgroup id="25" name="slab">
+  <object id="2247" name="slab" gid="77" x="300" y="600" width="50" height="50"/>
+  <object id="2248" name="slab" gid="77" x="350" y="600" width="50" height="50"/>
+  <object id="2249" name="slab" gid="77" x="300" y="500" width="50" height="50"/>
+  <object id="2250" name="slab" gid="77" x="350" y="500" width="50" height="50"/>
+  <object id="2251" name="slab" gid="77" x="300" y="400" width="50" height="50"/>
+  <object id="2252" name="slab" gid="77" x="350" y="400" width="50" height="50"/>
+  <object id="2253" name="slab" gid="77" x="1050" y="400" width="50" height="50"/>
+  <object id="2254" name="slab" gid="77" x="1000" y="400" width="50" height="50"/>
+  <object id="2255" name="slab" gid="77" x="1050" y="500" width="50" height="50"/>
+  <object id="2256" name="slab" gid="77" x="1000" y="500" width="50" height="50"/>
+  <object id="2257" name="slab" gid="77" x="1000" y="600" width="50" height="50"/>
+  <object id="2258" name="slab" gid="77" x="1050" y="600" width="50" height="50"/>
+  <object id="2259" name="slab" gid="77" x="450" y="400" width="50" height="50"/>
+  <object id="2260" name="slab" gid="77" x="500" y="400" width="50" height="50"/>
+  <object id="2261" name="slab" gid="77" x="550" y="400" width="50" height="50"/>
+  <object id="2262" name="slab" gid="77" x="600" y="400" width="50" height="50"/>
+  <object id="2263" name="slab" gid="77" x="650" y="400" width="50" height="50"/>
+  <object id="2264" name="slab" gid="77" x="700" y="400" width="50" height="50"/>
+  <object id="2265" name="slab" gid="77" x="750" y="400" width="50" height="50"/>
+  <object id="2266" name="slab" gid="77" x="800" y="400" width="50" height="50"/>
+  <object id="2267" name="slab" gid="77" x="850" y="400" width="50" height="50"/>
+  <object id="2268" name="slab" gid="77" x="900" y="400" width="50" height="50"/>
+  <object id="2269" name="slab" gid="77" x="600" y="800" width="50" height="50"/>
+  <object id="2270" name="slab" gid="77" x="800" y="800" width="50" height="50"/>
+  <object id="2271" name="slab" gid="77" x="750" y="800" width="50" height="50"/>
+  <object id="2272" name="slab" gid="77" x="700" y="800" width="50" height="50"/>
+  <object id="2273" name="slab" gid="77" x="650" y="800" width="50" height="50"/>
+  <object id="2282" name="slab" gid="77" x="600" y="700" width="50" height="50"/>
+  <object id="2283" name="slab" gid="77" x="800" y="700" width="50" height="50"/>
+  <object id="2284" name="slab" gid="77" x="750" y="700" width="50" height="50"/>
+  <object id="2285" name="slab" gid="77" x="700" y="700" width="50" height="50"/>
+  <object id="2286" name="slab" gid="77" x="650" y="700" width="50" height="50"/>
+ </objectgroup>
+ <objectgroup id="35" name="light">
+  <object id="2276" name="light" gid="119" x="70.6667" y="422.667" width="200" height="200"/>
+  <object id="2277" name="light" gid="119" x="1121.33" y="422.667" width="200" height="200"/>
+  <object id="2278" name="light" gid="119" x="1121.33" y="621.333" width="200" height="200"/>
+  <object id="2279" name="light" gid="119" x="872" y="874.667" width="200" height="200"/>
+  <object id="2280" name="light" gid="119" x="370.667" y="876" width="200" height="200"/>
+  <object id="2281" name="light" gid="119" x="72" y="624" width="200" height="200"/>
+ </objectgroup>
+ <objectgroup id="19" name="trampoline-mini"/>
+ <objectgroup id="31" name="trampoline"/>
+ <objectgroup id="30" name="small-spike"/>
+ <objectgroup id="9" name="spike-normal"/>
+ <objectgroup id="29" name="redCoin"/>
+ <objectgroup id="27" name="switch-spike" opacity="0.55"/>
+ <objectgroup id="8" name="save">
+  <object id="2274" name="save" gid="92" x="500" y="550" width="50" height="50"/>
+  <object id="2275" name="save" gid="92" x="900" y="550" width="50" height="50"/>
+ </objectgroup>
+ <objectgroup id="10" name="laser">
+  <object id="2287" name="laser" gid="101" x="600" y="800" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="2288" name="laser" gid="101" x="650" y="800" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="2289" name="laser" gid="101" x="700" y="800" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="2290" name="laser" gid="101" x="750" y="800" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="2292" name="laser" gid="101" x="800" y="800" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="36" name="modularWarp">
+  <object id="2293" name="modularWarp" gid="130" x="700" y="600" width="50" height="50">
+   <properties>
+    <property name="changemap" value="true"/>
+    <property name="destination" value="map01"/>
+   </properties>
+  </object>
+  <object id="2294" name="modularWarp" gid="131" x="550" y="300" width="50" height="50">
+   <properties>
+    <property name="changemap" value="true"/>
+    <property name="destination" value="map10"/>
+   </properties>
+  </object>
+  <object id="2295" name="modularWarp" gid="132" x="850" y="300" width="50" height="50">
+   <properties>
+    <property name="changemap" value="true"/>
+    <property name="destination" value="map25"/>
+   </properties>
+  </object>
+  <object id="2296" name="modularWarp" gid="133" x="150" y="200" width="50" height="50">
+   <properties>
+    <property name="changemap" value="true"/>
+    <property name="destination" value="boss-jevil01"/>
+   </properties>
+  </object>
+  <object id="2297" name="modularWarp" gid="134" x="1200" y="200" width="50" height="50">
+   <properties>
+    <property name="changemap" value="true"/>
+    <property name="destination" value="map23"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="34" name="shaders">
+  <properties>
+   <property name="shaderName" value="none"/>
+  </properties>
+ </objectgroup>
+ <objectgroup id="12" name="foregroundEffect">
+  <properties>
+   <property name="foregroundEffectType" value="none"/>
+  </properties>
+ </objectgroup>
+ <objectgroup id="22" name="mapEffect">
+  <properties>
+   <property name="effectType" value="none"/>
+  </properties>
+ </objectgroup>
+ <objectgroup id="15" name="music">
+  <properties>
+   <property name="songName" value="teleport_lobby"/>
+  </properties>
+ </objectgroup>
+ <objectgroup id="20" name="warps"/>
+ <objectgroup id="37" name="bg">
+  <properties>
+   <property name="bgName" value="castleBG_bw"/>
+   <property name="bgShader" value="circus"/>
+  </properties>
+ </objectgroup>
+</map>

@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="50" height="18" tilewidth="50" tileheight="50" infinite="0" nextlayerid="31" nextobjectid="1247">
+ <properties>
+  <property name="songName" value="rain"/>
+ </properties>
+ <tileset firstgid="1" source="ch1-tiles.tsx"/>
+ <tileset firstgid="89" source="../../textures/trampoline.tsx"/>
+ <tileset firstgid="92" source="../../textures/save.tsx"/>
+ <tileset firstgid="93" source="../../textures/spike.tsx"/>
+ <tileset firstgid="101" source="../../textures/laser.tsx"/>
+ <tileset firstgid="119" source="../../textures/light.tsx"/>
+ <tileset firstgid="121" source="../../textures/trampoline-mini.tsx"/>
+ <tileset firstgid="130" source="../../textures/transition-tiles.tsx"/>
+ <tileset firstgid="135" source="../../textures/small-spike.tsx"/>
+ <tileset firstgid="139" source="../../textures/laser_switch.tsx"/>
+ <layer id="1" name="tiles-main" width="50" height="18">
+  <data encoding="csv">
+0,0,0,0,0,33,0,33,0,0,0,0,33,0,33,0,33,0,33,0,0,0,33,0,33,0,0,33,0,33,0,0,33,0,33,0,33,0,33,0,33,0,33,0,33,0,0,33,0,0,
+0,0,0,0,0,33,0,33,0,0,0,0,33,0,33,0,33,0,33,0,0,0,33,0,33,0,0,33,0,33,0,0,33,0,33,0,33,0,33,0,33,0,33,0,33,0,0,33,0,0,
+0,0,0,0,0,33,0,33,0,0,0,0,33,0,33,0,33,0,33,36,36,36,35,0,35,0,0,35,0,35,0,0,33,0,33,0,33,0,33,0,33,0,33,0,33,0,0,33,0,0,
+0,0,0,0,0,33,0,33,0,0,0,0,33,0,33,0,33,0,33,0,0,0,0,0,0,0,0,0,0,0,0,0,33,0,35,0,33,0,33,0,33,0,33,0,33,0,0,33,0,0,
+0,0,0,0,0,33,0,33,0,0,0,0,33,0,33,0,35,36,35,0,35,0,35,0,35,0,0,35,0,35,0,0,33,0,0,0,33,0,33,0,33,0,33,0,33,0,0,33,0,0,
+36,36,36,36,36,35,0,35,36,36,36,36,35,0,35,0,0,0,0,0,33,0,33,0,0,0,0,33,0,33,0,0,35,36,36,36,35,0,33,0,33,0,33,0,33,0,0,33,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,0,35,0,35,0,33,0,35,0,35,0,0,33,0,33,0,0,0,0,0,0,0,0,33,0,35,36,35,0,33,0,0,35,36,36,
+36,36,36,36,36,36,36,36,36,36,36,36,36,36,35,0,33,0,33,0,33,0,0,0,33,0,0,33,0,35,0,0,35,0,0,0,35,0,33,0,0,0,0,0,33,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,0,33,0,33,0,35,0,33,0,0,33,0,0,0,0,0,0,0,0,33,0,35,36,36,36,36,36,35,0,0,0,0,0,
+36,36,36,36,36,35,0,35,36,36,35,0,0,0,35,36,33,0,33,0,33,0,33,0,33,0,0,33,0,35,0,0,35,0,0,0,33,0,0,0,0,0,0,0,0,0,0,35,36,36,
+0,0,0,0,0,33,0,33,0,0,33,0,0,0,33,0,33,0,33,0,33,0,33,0,35,36,0,35,0,33,0,0,33,0,0,0,33,0,0,0,0,0,0,0,0,0,0,33,0,0,
+36,36,36,35,0,35,0,35,0,35,36,36,36,36,35,0,33,0,33,0,33,0,33,0,0,0,0,0,0,33,0,0,33,0,0,0,33,0,0,35,36,36,36,36,36,35,0,33,0,0,
+0,0,0,33,0,33,0,33,0,33,0,0,0,0,0,0,33,0,33,0,33,0,35,36,36,35,0,0,36,35,0,0,33,36,36,36,33,0,35,33,0,0,0,0,0,33,0,33,0,0,
+0,0,0,33,0,33,0,33,0,33,0,35,36,36,35,0,33,0,33,0,33,0,0,0,0,0,0,0,0,0,0,0,33,0,0,0,33,0,0,33,0,35,36,35,0,33,0,33,0,0,
+0,0,0,33,0,33,0,33,0,33,0,33,0,0,33,0,33,0,33,0,33,0,0,0,0,0,0,0,0,0,0,0,33,0,35,0,33,0,0,33,0,33,0,33,0,33,0,33,0,0,
+0,0,0,33,0,33,0,33,0,33,0,33,0,0,33,0,33,0,33,0,33,0,0,0,0,0,0,0,0,0,0,0,33,0,33,0,33,0,0,33,0,33,0,33,0,33,0,33,0,0,
+0,0,0,33,0,33,0,33,0,33,0,33,0,0,33,0,33,0,33,0,33,0,0,0,0,0,0,0,0,0,0,0,33,0,33,0,33,0,0,33,0,33,0,33,0,33,0,33,0,0,
+0,0,0,33,0,33,0,33,0,33,0,33,0,0,33,0,33,0,33,0,33,0,0,0,0,0,0,0,0,0,0,0,33,0,33,0,33,0,0,33,0,33,0,33,0,33,0,33,0,0
+</data>
+ </layer>
+ <layer id="5" name="tiles-deco" width="50" height="18">
+  <data encoding="csv">
+0,0,0,0,0,0,34,0,0,0,0,0,0,34,0,0,0,34,0,41,41,41,0,34,0,34,34,0,34,0,0,0,0,34,0,34,0,0,0,34,0,0,0,34,0,0,0,0,37,41,
+0,0,0,0,0,0,34,0,0,0,0,0,0,34,0,0,0,34,0,41,37,41,0,34,0,34,34,0,34,0,0,0,0,34,0,34,0,0,0,34,0,0,0,34,0,0,0,0,41,41,
+0,0,0,0,0,0,34,0,0,0,0,0,0,34,0,0,0,34,0,0,0,0,0,34,0,34,34,0,34,0,0,0,0,34,0,34,0,0,0,34,0,0,0,34,0,0,0,0,41,37,
+0,0,0,0,0,0,34,0,0,0,0,0,0,34,0,0,0,34,0,0,0,0,34,0,34,34,34,34,34,34,0,0,0,34,0,34,0,0,0,34,0,0,0,34,0,0,0,0,41,41,
+0,0,0,0,0,0,34,0,0,0,0,0,0,34,0,0,0,0,0,0,0,0,0,34,0,34,34,0,34,0,0,0,0,55,55,55,0,0,0,34,0,0,0,34,0,0,0,0,37,41,
+0,0,0,0,0,0,34,0,0,0,0,0,0,34,0,0,0,0,0,0,0,0,0,34,34,34,34,0,34,0,0,0,0,0,0,0,0,0,0,34,0,0,0,34,0,0,0,0,41,41,
+55,55,55,55,55,55,55,55,55,55,55,55,55,55,0,0,0,0,0,0,0,0,0,34,0,34,34,0,34,0,0,0,34,34,34,34,34,0,0,34,0,0,0,34,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,34,0,34,34,0,34,0,0,0,0,34,34,34,0,0,0,55,55,55,55,55,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,0,34,34,0,34,34,0,0,34,34,34,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,0,34,34,0,34,0,0,0,0,34,34,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+55,55,55,55,55,0,0,0,55,55,0,0,0,0,0,34,0,0,0,0,0,0,0,34,0,0,55,0,34,0,0,0,0,34,34,34,0,0,0,0,0,0,0,0,0,0,0,0,37,41,
+0,0,0,0,34,0,0,0,34,0,0,0,0,0,0,34,0,0,0,0,0,0,0,55,55,55,55,55,55,0,0,0,0,34,34,34,0,0,0,0,0,0,0,0,0,0,0,0,41,41,
+0,0,0,0,34,0,0,0,34,0,55,55,55,55,55,34,0,0,0,0,0,0,0,0,0,0,55,55,0,0,0,0,0,0,0,0,0,0,0,0,55,55,55,55,55,0,0,0,41,41,
+0,0,0,0,34,0,0,0,34,0,34,0,0,0,0,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55,55,55,0,0,0,0,34,0,0,0,34,0,0,0,37,41,
+0,0,0,0,34,0,0,0,34,0,34,0,0,0,0,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,0,34,0,0,0,0,34,0,34,0,34,0,0,0,41,41,
+0,0,0,0,34,0,0,0,34,0,34,0,0,0,0,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,0,34,0,0,0,0,34,0,34,0,34,0,0,0,41,41,
+0,0,0,0,34,0,0,0,34,0,34,0,0,0,0,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,0,34,0,0,0,0,34,0,34,0,34,0,0,0,41,41,
+0,0,0,0,34,0,0,0,34,0,34,0,0,0,0,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,0,34,0,0,0,0,34,0,34,0,34,0,0,0,41,41
+</data>
+ </layer>
+ <layer id="18" name="tiles-deco2" width="50" height="18">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="16" name="falling">
+  <properties>
+   <property name="direction" value="down"/>
+  </properties>
+ </objectgroup>
+ <objectgroup id="28" name="camera">
+  <properties>
+   <property name="cameraType" value="unlockX"/>
+  </properties>
+ </objectgroup>
+ <objectgroup id="13" name="platform"/>
+ <objectgroup id="7" name="trampoline"/>
+ <objectgroup id="25" name="slab"/>
+ <objectgroup id="19" name="trampoline-mini"/>
+ <objectgroup id="9" name="spike-normal">
+  <object id="1230" name="spike" gid="97" x="1450" y="200" width="50" height="50">
+   <properties>
+    <property name="id" value="4"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1231" name="spike" gid="99" x="1350" y="200" width="50" height="50">
+   <properties>
+    <property name="id" value="6"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="8" name="save"/>
+ <objectgroup id="21" name="acidlayer"/>
+ <objectgroup id="27" name="solid_block">
+  <object id="1149" name="solid_block" gid="35" x="700" y="400" width="50" height="50"/>
+  <object id="1150" name="solid_block" gid="33" x="700" y="350" width="50" height="50"/>
+  <object id="1151" name="solid_block" gid="35" x="800" y="250" width="50" height="50"/>
+  <object id="1152" name="solid_block" gid="35" x="900" y="250" width="50" height="50"/>
+  <object id="1153" name="solid_block" gid="35" x="1200" y="350" width="50" height="50"/>
+  <object id="1154" name="solid_block" gid="35" x="1100" y="350" width="50" height="50"/>
+  <object id="1155" name="solid_block" gid="35" x="1350" y="550" width="50" height="50"/>
+  <object id="1156" name="solid_block" gid="35" x="1450" y="500" width="50" height="50"/>
+  <object id="1157" name="solid_block" gid="35" x="1600" y="400" width="50" height="50"/>
+  <object id="1158" name="solid_block" gid="35" x="1800" y="400" width="50" height="50"/>
+  <object id="1159" name="solid_block" gid="36" x="2000" y="600" width="50" height="50"/>
+  <object id="1160" name="solid_block" gid="36" x="2050" y="450" width="50" height="50"/>
+  <object id="1161" name="solid_block" gid="36" x="2100" y="600" width="50" height="50"/>
+  <object id="1162" name="solid_block" gid="36" x="2150" y="450" width="50" height="50"/>
+  <object id="1163" name="solid_block" gid="36" x="2200" y="600" width="50" height="50"/>
+  <object id="1166" name="solid_block" gid="33" x="1000" y="500" width="50" height="50"/>
+  <object id="1169" name="solid_block" gid="35" x="700" y="500" width="50" height="50"/>
+  <object id="1182" name="solid_block" gid="33" x="1200" y="400" width="50" height="50"/>
+  <object id="1183" name="solid_block" gid="33" x="1350" y="400" width="50" height="50"/>
+  <object id="1188" name="solid_block" gid="35" x="1900" y="450" width="50" height="50"/>
+  <object id="1189" name="solid_block" gid="36" x="1400" y="650" width="50" height="50"/>
+  <object id="1190" name="solid_block" gid="35" x="2350" y="350" width="50" height="50"/>
+  <object id="1191" name="solid_block" gid="35" x="2350" y="500" width="50" height="50"/>
+  <object id="1194" name="solid_block" gid="35" x="1200" y="550" width="50" height="50"/>
+  <object id="1197" name="solid_block" gid="35" x="1450" y="400" width="50" height="50"/>
+  <object id="1200" name="solid_block" gid="33" x="1350" y="350" width="50" height="50"/>
+  <object id="1204" name="laser" gid="113" x="250" y="450" width="50" height="50">
+   <properties>
+    <property name="direction" value="voff"/>
+   </properties>
+  </object>
+  <object id="1207" name="solid_block" gid="35" x="1100" y="250" width="50" height="50"/>
+  <object id="1220" name="spike" gid="95" x="1200" y="200" width="50" height="50">
+   <properties>
+    <property name="id" value="2"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1221" name="spike" gid="99" x="1100" y="200" width="50" height="50">
+   <properties>
+    <property name="id" value="6"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1241" name="laser" gid="113" x="2350" y="450" width="50" height="50">
+   <properties>
+    <property name="direction" value="voff"/>
+   </properties>
+  </object>
+  <object id="1242" name="laser" gid="113" x="2350" y="400" width="50" height="50">
+   <properties>
+    <property name="direction" value="voff"/>
+   </properties>
+  </object>
+  <object id="1245" name="solid_block" gid="139" x="1150" y="200" width="50" height="50"/>
+  <object id="1246" name="laser" gid="113" x="1800" y="350" width="50" height="50">
+   <properties>
+    <property name="direction" value="voff"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="30" name="laserswitch">
+  <object id="1205" name="laser_switch" gid="139" x="300" y="550" width="50" height="50"/>
+  <object id="1208" name="laser_switch" gid="139" x="1150" y="200" width="50" height="50"/>
+  <object id="1243" name="laser_switch" gid="139" x="1850" y="450" width="50" height="50"/>
+ </objectgroup>
+ <objectgroup id="29" name="shaders">
+  <properties>
+   <property name="shaderName" value="radioactive"/>
+  </properties>
+ </objectgroup>
+ <objectgroup id="10" name="laser">
+  <object id="1114" name="switch-spike" gid="95" x="800" y="300" width="50" height="50">
+   <properties>
+    <property name="id" value="2"/>
+    <property name="status" value="disabled"/>
+   </properties>
+  </object>
+  <object id="1120" name="laser" gid="101" x="1150" y="450" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1127" name="switch-spike" gid="95" x="1350" y="600" width="50" height="50">
+   <properties>
+    <property name="id" value="2"/>
+    <property name="status" value="disabled"/>
+   </properties>
+  </object>
+  <object id="1128" name="laser" gid="101" x="1050" y="750" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1129" name="laser" gid="101" x="1100" y="750" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1173" name="laser" gid="101" x="1150" y="750" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1174" name="laser" gid="101" x="1200" y="750" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1175" name="laser" gid="101" x="1250" y="750" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1176" name="laser" gid="101" x="1300" y="750" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1177" name="laser" gid="101" x="1350" y="750" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1178" name="laser" gid="101" x="1400" y="750" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1179" name="laser" gid="101" x="1450" y="750" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1180" name="laser" gid="101" x="1500" y="750" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1181" name="laser" gid="101" x="1550" y="750" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1206" name="laser" gid="107" x="1000" y="200" width="50" height="50">
+   <properties>
+    <property name="direction" value="v"/>
+   </properties>
+  </object>
+  <object id="1209" name="laser" gid="115" x="550" y="500" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1210" name="laser" gid="115" x="600" y="500" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1211" name="laser" gid="115" x="650" y="500" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1213" name="laser" gid="115" x="850" y="350" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1214" name="laser" gid="115" x="950" y="450" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1215" name="laser" gid="115" x="1050" y="350" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1217" name="laser" gid="101" x="1250" y="450" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1218" name="laser" gid="101" x="1300" y="450" width="50" height="50">
+   <properties>
+    <property name="direction" value="h"/>
+   </properties>
+  </object>
+  <object id="1222" name="laser" gid="115" x="1500" y="400" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1223" name="laser" gid="115" x="1550" y="400" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1227" name="laser" gid="115" x="1650" y="550" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1228" name="laser" gid="115" x="1700" y="550" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1229" name="laser" gid="115" x="1750" y="550" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1234" name="laser" gid="115" x="1850" y="200" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1239" name="laser" gid="115" x="1850" y="700" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+  <object id="1240" name="laser" gid="115" x="1900" y="700" width="50" height="50">
+   <properties>
+    <property name="direction" value="hoff"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="26" name="switch-spike" visible="0">
+  <object id="1107" name="switch-spike" gid="93" x="700" y="450" width="50" height="50">
+   <properties>
+    <property name="id" value="0"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1112" name="switch-spike" gid="94" x="750" y="350" width="50" height="50">
+   <properties>
+    <property name="id" value="1"/>
+    <property name="status" value="disabled"/>
+   </properties>
+  </object>
+  <object id="1113" name="switch-spike" gid="96" x="1050" y="250" width="50" height="50">
+   <properties>
+    <property name="id" value="3"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1115" name="switch-spike" gid="95" x="900" y="300" width="50" height="50">
+   <properties>
+    <property name="id" value="2"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1119" name="switch-spike" gid="94" x="1050" y="500" width="50" height="50">
+   <properties>
+    <property name="id" value="1"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1123" name="switch-spike" gid="95" x="1100" y="400" width="50" height="50">
+   <properties>
+    <property name="id" value="2"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1124" name="switch-spike" gid="93" x="1200" y="300" width="50" height="50">
+   <properties>
+    <property name="id" value="0"/>
+    <property name="status" value="disabled"/>
+   </properties>
+  </object>
+  <object id="1125" name="switch-spike" gid="94" x="1250" y="400" width="50" height="50">
+   <properties>
+    <property name="id" value="1"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1126" name="switch-spike" gid="96" x="1300" y="400" width="50" height="50">
+   <properties>
+    <property name="id" value="3"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1132" name="switch-spike" gid="93" x="1450" y="450" width="50" height="50">
+   <properties>
+    <property name="id" value="0"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1134" name="switch-spike" gid="95" x="1600" y="450" width="50" height="50">
+   <properties>
+    <property name="id" value="2"/>
+    <property name="status" value="disabled"/>
+   </properties>
+  </object>
+  <object id="1135" name="switch-spike" gid="93" x="1800" y="350" width="50" height="50">
+   <properties>
+    <property name="id" value="0"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1136" name="switch-spike" gid="93" x="1600" y="350" width="50" height="50">
+   <properties>
+    <property name="id" value="0"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1139" name="switch-spike" gid="93" x="2000" y="550" width="50" height="50">
+   <properties>
+    <property name="id" value="0"/>
+    <property name="status" value="disabled"/>
+   </properties>
+  </object>
+  <object id="1140" name="switch-spike" gid="93" x="2100" y="550" width="50" height="50">
+   <properties>
+    <property name="id" value="0"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1141" name="switch-spike" gid="93" x="2200" y="550" width="50" height="50">
+   <properties>
+    <property name="id" value="0"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1142" name="switch-spike" gid="95" x="2050" y="500" width="50" height="50">
+   <properties>
+    <property name="id" value="2"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1143" name="switch-spike" gid="95" x="2150" y="500" width="50" height="50">
+   <properties>
+    <property name="id" value="2"/>
+    <property name="status" value="disabled"/>
+   </properties>
+  </object>
+  <object id="1185" name="switch-spike" gid="93" x="1400" y="600" width="50" height="50">
+   <properties>
+    <property name="id" value="0"/>
+    <property name="status" value="disabled"/>
+   </properties>
+  </object>
+  <object id="1186" name="switch-spike" gid="95" x="1900" y="500" width="50" height="50">
+   <properties>
+    <property name="id" value="2"/>
+    <property name="status" value="disabled"/>
+   </properties>
+  </object>
+  <object id="1192" name="switch-spike" gid="93" x="2350" y="450" width="50" height="50">
+   <properties>
+    <property name="id" value="0"/>
+    <property name="status" value="disabled"/>
+   </properties>
+  </object>
+  <object id="1193" name="switch-spike" gid="95" x="2350" y="400" width="50" height="50">
+   <properties>
+    <property name="id" value="2"/>
+    <property name="status" value="disabled"/>
+   </properties>
+  </object>
+  <object id="1195" name="switch-spike" gid="96" x="1150" y="550" width="50" height="50">
+   <properties>
+    <property name="id" value="3"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1196" name="switch-spike" gid="95" x="1200" y="600" width="50" height="50">
+   <properties>
+    <property name="id" value="2"/>
+    <property name="status" value="disabled"/>
+   </properties>
+  </object>
+  <object id="1199" name="switch-spike" gid="94" x="1400" y="350" width="50" height="50">
+   <properties>
+    <property name="id" value="1"/>
+    <property name="status" value="active"/>
+   </properties>
+  </object>
+  <object id="1203" name="laser" gid="107" x="350" y="450" width="50" height="50">
+   <properties>
+    <property name="direction" value="v"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="11" name="bg">
+  <properties>
+   <property name="bgName" value="castleBG3"/>
+   <property name="bgShader" value="toxic"/>
+  </properties>
+ </objectgroup>
+ <objectgroup id="12" name="foregroundEffect">
+  <properties>
+   <property name="foregroundEffectType" value="toxic"/>
+  </properties>
+ </objectgroup>
+ <objectgroup id="22" name="mapEffect">
+  <properties>
+   <property name="effectType" value="poison-fog"/>
+  </properties>
+ </objectgroup>
+ <objectgroup id="15" name="music">
+  <properties>
+   <property name="songName" value="castle_underground"/>
+  </properties>
+ </objectgroup>
+ <objectgroup id="20" name="warps">
+  <object id="1099" name="warp" gid="133" x="0" y="450" width="50" height="50">
+   <properties>
+    <property name="direction" value="left"/>
+    <property name="target" value="map30"/>
+   </properties>
+  </object>
+  <object id="1100" name="warp" gid="131" x="2450" y="400" width="50" height="50">
+   <properties>
+    <property name="direction" value="right"/>
+    <property name="target" value="map32"/>
+   </properties>
+  </object>
+  <object id="1101" name="warp" gid="131" x="2450" y="450" width="50" height="50">
+   <properties>
+    <property name="direction" value="right"/>
+    <property name="target" value="map32"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>
